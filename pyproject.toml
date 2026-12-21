@@ -27,3 +27,4 @@ src = ["."]
 
 [project.scripts]
 llm = "gpt.main:cli"
+train = "gpt.train:cli"
